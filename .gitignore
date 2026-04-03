@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Local Data
+patients.json
+
+# IA Models (Very large files)
+gguf/*.gguf
+gguf/*
+
+# IDEs
+.vscode/
+.idea/
+.gemini/
